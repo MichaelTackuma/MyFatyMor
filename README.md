@@ -1,2 +1,2 @@
-# MyFatyMor
-Algo simple
+# FlowersSweetLove
+FlowersSweetLove
