@@ -1,0 +1,2 @@
+# MyFatyMor
+Algo simple
