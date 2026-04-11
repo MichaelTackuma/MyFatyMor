@@ -22,23 +22,42 @@ body {
 }
 
 #lyrics {
-  font-size: 28px;
-  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(90%, 520px);
+  
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(253, 221, 37, 0.35);
+  border-radius: 16px;
+  padding: 14px 22px;
+  
+  font-family: 'Arial Narrow', Arial, sans-serif;
+  font-size: clamp(0.9rem, 3vw, 1.3rem);
   color: white;
-  position: absolute;
-  margin-bottom: 20%;
-  z-index: 1;
   font-weight: bold;
-  letter-spacing: 4px;
+  letter-spacing: 3px;
+  line-height: 1.6;
+  text-align: center;
+  
+  z-index: 200;
+  min-height: 54px;
+  
+  /* Transición suave */
+  transition: opacity 0.25s ease;
 }
-@media only screen and (max-width: 600px) {
-  /* Estilos específicos para dispositivos con un ancho máximo de 600px */
-  #lyrics {
-      font-size: 14px; /* Reduce el tamaño del texto para dispositivos más pequeños */
-      margin-bottom: 530px;
-      letter-spacing: 3px;
-  }
 
+/* Elimina o sobreescribe el @media que tenías antes para #lyrics */
+@media only screen and (max-width: 600px) {
+  #lyrics {
+    font-size: clamp(0.75rem, 4vw, 1rem);
+    bottom: 12px;
+    padding: 10px 16px;
+    letter-spacing: 2px;
+  }
 }
 /* === TARJETA DE MENSAJE === */
 .titulo {
